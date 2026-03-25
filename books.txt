@@ -1,0 +1,8 @@
+
+the book:mr. book:Y:1
+the better book:mr. better book:N:blank
+the best book:mr. book:Y:admin
+the silly tree:google:N:blank
+1:1:N:blank
+the wise mysterious ahh book:me!!!!:N:blank
+Book of Exodus:???:N:blank
